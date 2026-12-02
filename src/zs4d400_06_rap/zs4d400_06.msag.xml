@@ -1,0 +1,32 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_MSAG" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <T100A>
+    <ARBGB>ZS4D400_06</ARBGB>
+    <MASTERLANG>E</MASTERLANG>
+    <STEXT>Meine Message Class</STEXT>
+   </T100A>
+   <T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZS4D400_06</ARBGB>
+     <MSGNR>003</MSGNR>
+     <TEXT>Carrierid &amp;1 and connection id &amp;2 exist</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZS4D400_06</ARBGB>
+     <MSGNR>101</MSGNR>
+     <TEXT>Priceless than or equal to 0 is not allowed</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZS4D400_06</ARBGB>
+     <MSGNR>102</MSGNR>
+     <TEXT>&amp;1 ist keine gültige Währungseinheit</TEXT>
+    </T100>
+   </T100>
+  </asx:values>
+ </asx:abap>
+</abapGit>

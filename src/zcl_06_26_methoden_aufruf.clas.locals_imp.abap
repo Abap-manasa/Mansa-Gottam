@@ -1,0 +1,45 @@
+*"* use this source file for the definition and implementation of
+*"* local helper classes, interface definitions and type
+*"* declarations
+*class lcl_localcassconnection_ definition create private.
+Class lcl_localconnection definition . "or we can remove create part also .
+
+  public section.
+DATA carrier_id TYPE /dmo/carrier_id.
+DATA connection_id TYPE /dmo/connection_id.
+
+CLASS-DATA counter TYPE i. " static attributes
+
+METHODS set_attributes
+IMPORTING
+i_carrier_id TYPE /dmo/carrier_id Optional
+i_connection_id TYPE /dmo/connection_id.
+
+METHODS get_attributes
+EXPORTING
+e_carrier_id TYPE /dmo/carrier_id
+e_connection_id TYPE /dmo/connection_id.
+
+  protected section.
+  private section.
+
+endclass.
+
+class lcl_localconnection implementation.
+
+
+
+  method set_attributes.
+
+  carrier_id = i_carrier_id. " oder me->carrier_id = i_carrier_id.
+connection_id = i_connection_id.
+counter = counter + 1.
+endmethod.
+
+method get_attributes.
+  e_carrier_id = carrier_id. "oder e->carrier_id = i_carrier_id.
+e_connection_id = connection_id.
+
+  endmethod.
+
+endclass.

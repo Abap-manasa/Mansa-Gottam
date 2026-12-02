@@ -1,0 +1,11 @@
+@EndUserText: {
+  label: 'Service Definition for Z06_C_ACONN'
+}
+@ObjectModel: {
+  leadingEntity: {
+    name: 'Z06_C_ACONN'
+  }
+}
+define service ZUI_Z06ACONN_O4 provider contracts odata_v4_ui {
+  expose Z06_C_ACONN as MYCONNECTION;
+}

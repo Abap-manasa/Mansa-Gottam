@@ -1,0 +1,11 @@
+@EndUserText: {
+  label: 'Service Definition for ZC_06FLIGHT'
+}
+@ObjectModel: {
+  leadingEntity: {
+    name: 'ZC_06FLIGHT'
+  }
+}
+define service ZUI_06FLIGHT_O4 provider contracts odata_v4_ui {
+  expose ZC_06FLIGHT as FLIGHT;
+}

@@ -1,0 +1,20 @@
+projection implementation in class Z06_BP_C_ACONN unique;
+strict ( 2 );
+extensible;
+use draft;
+use side effects;
+define behavior for Z06_C_ACONN alias MYCONNECTION
+extensible
+use etag
+{
+  use create;
+  use update;
+  use delete;
+
+  use action Edit;
+  use action Activate;
+  use action Discard;
+  use action Resume;
+  use action Prepare;
+
+}

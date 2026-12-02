@@ -1,0 +1,61 @@
+*"* use this source file for the definition and implementation of
+*"* local helper classes, interface definitions and type
+*"* declarations
+*class lcl_localcassconnection_ definition create private.
+Class lcl_localconnection definition create public. "or we can remove create part also .
+*Class lcl_localcassconnection_ definition
+  public section.
+DATA carrier_id TYPE /dmo/carrier_id.
+DATA connection_id TYPE /dmo/connection_id.
+
+CLASS-DATA counter TYPE i. " static attributes
+
+METHODS set_attributes
+IMPORTING
+i_carrier_id TYPE /dmo/carrier_id Optional
+i_connection_id TYPE /dmo/connection_id
+RAISING
+  cx_abap_invalid_value.
+
+*METHODS get_attributes
+*EXPORTING
+*e_carrier_id TYPE /dmo/carrier_id
+*e_connection_id TYPE /dmo/connection_id.
+
+
+METHODS get_output RETURNING VALUE(r_output) TYPE string_table.
+
+  protected section.
+  private section.
+
+endclass.
+
+class lcl_localconnection implementation.
+
+
+
+  method set_attributes.
+
+  If i_carrier_id IS INITIAL OR i_connection_id IS INITIAL.
+  RAISE EXCEPTION TYPE cx_abap_invalid_value.
+ ENDIF.
+
+  carrier_id = i_carrier_id. " oder me->carrier_id = i_carrier_id.
+connection_id = i_connection_id.
+counter = counter + 1.
+endmethod.
+
+*method get_attributes.
+*  e_carrier_id = carrier_id. "oder e->carrier_id = i_carrier_id.
+*e_connection_id = connection_id.
+*
+*  endmethod.
+
+  method get_output.
+  APPEND |..................................| TO r_output.
+  APPEND |Carrier:   { carrier_id }| TO r_output.
+  APPEND |Connection  { connection_id }| TO r_output.
+
+  endmethod.
+
+endclass.
